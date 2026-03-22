@@ -1,6 +1,6 @@
 // ================= TELEGRAM BOT KONFIGURATSIYASI =================
 // Bu qiymatlarni o'zingiznikiga moslang.
-const TELEGRAM_BOT_TOKEN = "8139948146:AAE4dlFU019RS2PJskOXgE4o3RNNw8vkAoU";
+const TELEGRAM_BOT_TOKEN = "6873607926:AAFEFpW-NsXbcU8zjmxIN_2dgRk-_K03_YM";
 const TELEGRAM_ADMIN_CHAT_IDS = ["656241681"]; // admin doimo oladi
 const TELEGRAM_USERS_FILE = "data/users.json"; // [{name, group, chatId}]
 const TELEGRAM_CHAT_FALLBACK_FILE = "data/chat-ids.json"; // qo'shimcha umumiy ID lar
